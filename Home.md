@@ -1,9 +1,6 @@
 # Minas Move Bem - MMB
 <img src="https://github.com/user-attachments/assets/c9d8d496-5bf1-494c-bd82-28a04cff5038" width="200"/>
 
-
-## 🧩 Modelagem de Negócio
-
 Esta Wiki documenta os processos de negócio do sistema MMB (Minas Move Bem), uma plataforma de aluguel de veículos que atende desde motos até aviões.
 
 
