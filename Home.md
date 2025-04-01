@@ -27,3 +27,17 @@ ENTREGA 2 -
 - [Regras de Negócio](Regras-de-Negocio)
 - [Histórias de Usuário](Historias-de-Usuario)
 - [Protótipos (em breve)](Protótipos)
+
+## 🧑‍🎓👩‍🎓 Projeto desenvolvido por:
+
+- Kayky Pires de Paula  
+- Gustavo Bertoluzzi Cardoso  
+- Isabella Vieira Silva Rosseto  
+- Rafael Dias Silva Costa  
+
+## 📖 Curso:
+
+**Ciência da Computação**  
+Centro Universitário FEI  
+São Bernardo do Campo – SP
+
