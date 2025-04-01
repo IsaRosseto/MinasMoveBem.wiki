@@ -2,7 +2,7 @@
 
 Bem-vindo à Wiki oficial do projeto **Minas Move Bem**, uma plataforma de aluguel de veículos que abrange desde motos até aviões de pequeno porte.
 
-## 📚 Índice
+## Índice
 
 - [Modelo de Processo de Software](Modelo-de-Processo-de-Software)
 - [Stakeholders](Stakeholders)
