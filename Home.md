@@ -4,7 +4,7 @@ Bem-vindo à Wiki oficial do projeto **Minas Move Bem**, uma plataforma de alugu
 
 ## Índice
 
-- [Processo de negócio] (Processo-de-negocio)
+- [Processo de negócio](Processo-de-negocio)
 - [Modelo de Processo de Software](Modelo-de-Processo-de-Software)
 - [Stakeholders](Stakeholders)
 - [Técnica de Coleta de Requisitos](Tecnica-de-Coleta-de-Requisitos)
