@@ -1,6 +1,22 @@
-# Minas Move Bem (M.M.B)
+# Minas Move Bem - MMB
 
-Bem-vindo à Wiki oficial do projeto **Minas Move Bem**, uma plataforma de aluguel de veículos que abrange desde motos até aviões de pequeno porte.
+## 🧩 Modelagem de Negócio
+
+Esta Wiki documenta os processos de negócio do sistema MMB (Minas Move Bem), uma plataforma de aluguel de veículos que atende desde motos até aviões.
+
+
+## 📚 Índice de Páginas
+
+- [Descrição do Negócio](Descricao-do-Negocio)
+- [Visão Geral dos Processos](Visao-Geral-dos-Processos)
+- [Processo 1 - Aluguel de Veículo](Aluguel-de-Veiculo)
+- [Processo 2 - Pagamento](Pagamento)
+- [Processo 3 - Locação do Veículo](Locacao-do-Veiculo)
+- [Processo 4 - Devolução](Devolucao)
+- [Autores](Autores)
+
+
+##Entrega 2 
 
 ## Índice
 
