@@ -25,6 +25,16 @@ ENTREGA 2 -
 - [Histórias de Usuário](Historias-de-Usuario)
 - [Protótipos (em breve)](Protótipos)
 
+
+ENTREGA 3 - 
+
+- [Diagrama de Contexto](Diagrama-de-Contexto)
+- [Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso)
+- [Especificacao dos Casos de Uso](Especificacao-dos-Casos-de-Uso)
+- [Modelo Conceitual](Modelo-Conceitual)
+- [Classes de Dominio](Classes-de-Dominio)
+
+
 ## 🧑‍🎓👩‍🎓 Projeto desenvolvido por:
 
 - Kayky Pires de Paula  
