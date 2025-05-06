@@ -21,7 +21,7 @@ ENTREGA 2 -
 - [Técnica de Coleta de Requisitos](Tecnica-de-Coleta-de-Requisitos)
 - [Requisitos Funcionais](Requisitos-Funcionais)
 - [Requisitos Não Funcionais](Requisitos-Nao-Funcionais)
-- [Regras de Negócio](Regras-de-Negocio)
+- [Regras de Negócio](Regras-de-Negócio)
 - [Histórias de Usuário](Historias-de-Usuario)
 - [Protótipos (em breve)](Protótipos)
 
