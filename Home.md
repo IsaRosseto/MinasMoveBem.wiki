@@ -1,20 +1,28 @@
-# Minas Move Bem - MMB
-<img src="https://github.com/user-attachments/assets/c9d8d496-5bf1-494c-bd82-28a04cff5038" width="200"/>
+<h1 align="center">🚗 Minas Move Bem – MMB</h1>
 
-Esta Wiki documenta os processos de negócio do sistema MMB (Minas Move Bem), uma plataforma de aluguel de veículos que atende desde motos até aviões.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c9d8d496-5bf1-494c-bd82-28a04cff5038" width="220" alt="Logo MMB"/>
+</p>
 
+<p align="center">
+  Plataforma de aluguel de veículos que vai de <strong>motos</strong> a <strong>aviões</strong>.<br/>
+  Esta wiki documenta os processos de negócio e a engenharia do sistema.
+</p>
 
-## 📚 Índice de Páginas
+---
+
+## 📑 Índice Rápido
 
 - [Descrição do Negócio](Descricao-do-Negocio)
 - [Visão Geral dos Processos](Visao-Geral-dos-Processos)
 - [Modelagem dos Processos de Negócio](modelagem-dos-processos-de-negocio)
-- [Processo 1 - Aluguel de Veículo](Aluguel-de-Veiculo)
-- [Processo 2 - Pagamento](Pagamento)
-- [Processo 3 - Locação do Veículo](Locacao-do-Veiculo)
-- [Processo 4 - Devolução](Devolucao)
+- [Processo 1 – Aluguel de Veículo](Aluguel-de-Veiculo)
+- [Processo 2 – Pagamento](Pagamento)
+- [Processo 3 – Locação do Veículo](Locacao-do-Veiculo)
+- [Processo 4 – Devolução](Devolucao)
 
-ENTREGA 2 - 
+<details>
+  <summary><strong>📦 ENTREGA 2 – Análise de Requisitos</strong></summary>
 
 - [Modelo de Processo de Software](Modelo-de-Processo-de-Software)
 - [Stakeholders](Stakeholders)
@@ -25,14 +33,18 @@ ENTREGA 2 -
 - [Histórias de Usuário](Historias-de-Usuario)
 - [Protótipos (em breve)](Protótipos)
 
+</details>
 
-ENTREGA 3 - 
+<details>
+  <summary><strong>🛠️ ENTREGA 3 – Modelo de Análise</strong></summary>
 
 - [Diagrama de Contexto](Diagrama-de-Contexto)
 - [Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso)
-- [Especificacao dos Casos de Uso](Especificacao-dos-Casos-de-Uso)
+- [Especificação dos Casos de Uso](Especificacao-dos-Casos-de-Uso)
 - [Modelo Conceitual](Modelo-Conceitual)
-- [Classes de Dominio](Classes-de-Dominio)
+- [Classes de Domínio](Classes-de-Dominio)
+
+</details>
 
 
 ## 🧑‍🎓👩‍🎓 Projeto desenvolvido por:
@@ -48,3 +60,8 @@ ENTREGA 3 - 
 Centro Universitário FEI  
 São Bernardo do Campo – SP
 
+---
+
+<p align="center">
+  <sub>© 2025 - Minas Move Bem • Todos os direitos reservados</sub>
+</p>
