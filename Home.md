@@ -25,8 +25,6 @@
   <summary><strong>📦 ENTREGA 2 – Análise de Requisitos</strong></summary>
 
 - [Modelo de Processo de Software](Modelo-de-Processo-de-Software)
-- [Stakeholders](Stakeholders)
-- [Técnica de Coleta de Requisitos](Tecnica-de-Coleta-de-Requisitos)
 - [Requisitos Funcionais](Requisitos-Funcionais)
 - [Requisitos Não Funcionais](Requisitos-Nao-Funcionais)
 - [Regras de Negócio](Regras-de-Negócio)
