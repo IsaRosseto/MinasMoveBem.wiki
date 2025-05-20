@@ -20,6 +20,8 @@
 - [Processo 2 – Pagamento](Pagamento)
 - [Processo 3 – Locação do Veículo](Locacao-do-Veiculo)
 - [Processo 4 – Devolução](Devolucao)
+</details>
+
 
 <details>
   <summary><strong>📦 ENTREGA 2 – Análise de Requisitos</strong></summary>
