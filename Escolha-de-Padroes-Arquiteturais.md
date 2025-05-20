@@ -31,7 +31,7 @@ Alterações no banco **afetariam apenas** esta camada; as demais continuam inta
 
 ---
 
-> **Resumo visual**
+
 
 ```mermaid
 graph LR
