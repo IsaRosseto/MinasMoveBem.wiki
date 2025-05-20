@@ -10,8 +10,8 @@
 </p>
 
 ---
-
-## 📑 Índice Rápido
+<details>
+  <summary><strong>📦 ENTREGA 1 – Descrição do negócio</strong></summary>
 
 - [Descrição do Negócio](Descricao-do-Negocio)
 - [Visão Geral dos Processos](Visao-Geral-dos-Processos)
