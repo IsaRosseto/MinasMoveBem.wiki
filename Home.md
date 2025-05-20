@@ -52,6 +52,7 @@
 
 - [Escolha de Padrões Arquiteturais](Escolha-de-Padroes-Arquiteturais) 
 - [Projeto de Arquitetura](Projeto-de-Arquitetura) 
+- [Requisitos Não Funcionais](Requisitos-arquitetura)
 
 </details>
 
