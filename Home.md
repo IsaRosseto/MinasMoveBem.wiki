@@ -1,4 +1,4 @@
-<h1 align="center">🚗 Minas Move Bem – MMB</h1>
+<h1 align="center">🚗 Minas Move Bem – MMB</h1>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/c9d8d496-5bf1-494c-bd82-28a04cff5038" width="220" alt="Logo MMB"/>
@@ -16,13 +16,13 @@
 - [Descrição do Negócio](Descricao-do-Negocio)
 - [Visão Geral dos Processos](Visao-Geral-dos-Processos)
 - [Modelagem dos Processos de Negócio](modelagem-dos-processos-de-negocio)
-- [Processo 1 – Aluguel de Veículo](Aluguel-de-Veiculo)
-- [Processo 2 – Pagamento](Pagamento)
-- [Processo 3 – Locação do Veículo](Locacao-do-Veiculo)
-- [Processo 4 – Devolução](Devolucao)
+- [Processo 1 – Aluguel de Veículo](Aluguel-de-Veiculo)
+- [Processo 2 – Pagamento](Pagamento)
+- [Processo 3 – Locação do Veículo](Locacao-do-Veiculo)
+- [Processo 4 – Devolução](Devolucao)
 
 <details>
-  <summary><strong>📦 ENTREGA 2 – Análise de Requisitos</strong></summary>
+  <summary><strong>📦 ENTREGA 2 – Análise de Requisitos</strong></summary>
 
 - [Modelo de Processo de Software](Modelo-de-Processo-de-Software)
 - [Requisitos Funcionais](Requisitos-Funcionais)
@@ -34,7 +34,7 @@
 </details>
 
 <details>
-  <summary><strong>🛠️ ENTREGA 3 – Modelo de Análise</strong></summary>
+  <summary><strong>🛠️ ENTREGA 3 – Modelo de Análise</strong></summary>
 
 - [Diagrama de Contexto](Diagrama-de-Contexto)
 - [Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso)
@@ -44,15 +44,25 @@
 
 </details>
 
+<details>
+  <summary><strong>🏗️ ENTREGA 4 – Arquitetura</strong></summary>
 
-## 🧑‍🎓👩‍🎓 Projeto desenvolvido por:
+
+- [Escolha de Padrões Arquiteturais](Escolha-de-Padroes-Arquiteturais) 
+- [Projeto de Arquitetura](Projeto-de-Arquitetura) 
+
+</details>
+
+---
+
+## 🧑‍🎓👩‍🎓 Projeto desenvolvido por
 
 - Kayky Pires de Paula  
 - Gustavo Bertoluzzi Cardoso  
 - Isabella Vieira Silva Rosseto  
 - Rafael Dias Silva Costa  
 
-## 📖 Curso:
+## 📖 Curso
 
 **Ciência da Computação**  
 Centro Universitário FEI  
@@ -61,5 +71,5 @@ São Bernardo do Campo – SP
 ---
 
 <p align="center">
-  <sub>© 2025 - Minas Move Bem • Todos os direitos reservados</sub>
+  <sub>© 2025 • Minas Move Bem • Todos os direitos reservados</sub>
 </p>
